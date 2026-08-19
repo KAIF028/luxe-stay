@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LuxeStay | Luxury Hotel & Resort</title>
+
+    <meta name="description"
+        content="LuxeStay is a premium luxury hotel and resort offering exceptional rooms, dining, wellness and unforgettable experiences.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar" id="navbar">
+
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">
+                LUXE<span>STAY</span>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="active">Home</a>
+                <a href="rooms.html">Rooms & Suites</a>
+                <a href="about.html">About</a>
+                <a href="#amenities">Amenities</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <a href="#booking" class="nav-book-btn">
+                Book Your Stay
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-container">
+
+                <div class="hero-content">
+
+                    <p class="hero-eyebrow">
+                        WELCOME TO LUXESTAY
+                    </p>
+
+                    <h1>
+                        Where Luxury
+                        <br>
+                        Meets <em>Comfort.</em>
+                    </h1>
+
+                    <p class="hero-text">
+                        Discover an exceptional stay where timeless elegance,
+                        modern comfort, and unforgettable experiences come together.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#booking" class="btn btn-primary">
+                            Book Your Stay
+                            <span>→</span>
+                        </a>
+
+                        <a href="#rooms" class="btn btn-light">
+                            Explore Rooms
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="hero-scroll">
+                <span>SCROLL TO EXPLORE</span>
+                <div class="scroll-line"></div>
+            </div>
+
+        </section>
+
+
+        <!-- ================= BOOKING BAR ================= -->
+
+        <section class="booking-section" id="booking">
+
+            <div class="container">
+
+                <div class="booking-card">
+
+                    <div class="booking-field">
+
+                        <label for="checkin">
+                            CHECK-IN
+                        </label>
+
+                        <input type="date" id="checkin">
+
+                    </div>
+
+
+                    <div class="booking-divider"></div>
+
+
+                    <div class="booking-field">
+
+                        <label for="checkout">
+                            CHECK-OUT
+                        </label>
+
+                        <input type="date" id="checkout">
+
+                    </div>
+
+
+                    <div class="booking-divider"></div>
+
+
+                    <div class="booking-field">
+
+                        <label for="guests">
+                            GUESTS
+                        </label>
+
+                        <select id="guests">
+                            <option value="1">1 Guest</option>
+                            <option value="2" selected>2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                            <option value="5">5+ Guests</option>
+                        </select>
+
+                    </div>
+
+
+                    <button class="availability-btn" id="checkAvailability">
+                        Check Availability
+                        <span>→</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= INTRO ================= -->
+
+        <section class="intro section-padding">
+
+            <div class="container intro-grid">
+
+                <div class="section-label">
+
+                    <span>01</span>
+
+                    <div></div>
+
+                    <p>
+                        THE LUXESTAY EXPERIENCE
+                    </p>
+
+                </div>
+
+
+                <div class="intro-content">
+
+                    <h2>
+                        A stay designed
+                        <span>around you.</span>
+                    </h2>
+
+                    <p>
+                        From the moment you arrive, every detail at LuxeStay
+                        is thoughtfully designed to make your stay effortless,
+                        relaxing, and truly memorable.
+                    </p>
+
+                    <a href="about.html" class="text-link">
+                        Discover Our Story
+                        <span>↗</span>
+                    </a>
+
+                </div>
+
+
+                <div class="intro-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1400&q=85"
+                        alt="Luxury LuxeStay hotel exterior"
+                        loading="lazy"
+                    >
+
+                    <div class="image-badge">
+                        <strong>5★</strong>
+                        <span>Luxury Hospitality</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ROOMS ================= -->
+
+        <section class="rooms section-padding" id="rooms">
+
+            <div class="container">
+
+                <div class="section-top">
+
+                    <div class="section-label">
+
+                        <span>02</span>
+
+                        <div></div>
+
+                        <p>
+                            STAY YOUR WAY
+                        </p>
+
+                    </div>
+
+
+                    <div class="section-title">
+
+                        <h2>
+                            Rooms & <em>Suites</em>
+                        </h2>
+
+                        <p>
+                            Elegant spaces designed for rest,
+                            relaxation, and unforgettable stays.
+                        </p>
+
+                    </div>
+
+
+                    <a href="rooms.html" class="outline-link">
+                        View All Rooms →
+                    </a>
+
+                </div>
+
+
+                <div class="rooms-grid">
+
+
+                    <!-- ROOM 1 -->
+
+                    <article class="room-card">
+
+                        <div class="room-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1200&q=85"
+                                alt="Deluxe King Room"
+                                loading="lazy"
+                            >
+
+                            <span class="room-tag">
+                                POPULAR
+                            </span>
+
+                        </div>
+
+
+                        <div class="room-info">
+
+                            <div>
+
+                                <h3>
+                                    Deluxe King Room
+                                </h3>
+
+                                <p>
+                                    King Bed · 2 Guests · City View
+                                </p>
+
+                            </div>
+
+                            <div class="room-price">
+                                <strong>$189</strong>
+                                <span>/ night</span>
+                            </div>
+
+                        </div>
+
+
+                        <a href="rooms.html" class="room-link">
+                            Explore Room →
+                        </a>
+
+                    </article>
+
+
+                    <!-- ROOM 2 -->
+
+                    <article class="room-card">
+
+                        <div class="room-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=85"
+                                alt="Executive Suite"
+                                loading="lazy"
+                            >
+
+                        </div>
+
+
+                        <div class="room-info">
+
+                            <div>
+
+                                <h3>
+                                    Executive Suite
+                                </h3>
+
+                                <p>
+                                    King Bed · 3 Guests · Lounge Area
+                                </p>
+
+                            </div>
+
+                            <div class="room-price">
+                                <strong>$279</strong>
+                                <span>/ night</span>
+                            </div>
+
+                        </div>
+
+
+                        <a href="rooms.html" class="room-link">
+                            Explore Room →
+                        </a>
+
+                    </article>
+
+
+                    <!-- ROOM 3 -->
+
+                    <article class="room-card">
+
+                        <div class="room-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=85"
+                                alt="Presidential Suite"
+                                loading="lazy"
+                            >
+
+                            <span class="room-tag signature">
+                                SIGNATURE
+                            </span>
+
+                        </div>
+
+
+                        <div class="room-info">
+
+                            <div>
+
+                                <h3>
+                                    Presidential Suite
+                                </h3>
+
+                                <p>
+                                    King Bed · 4 Guests · Panoramic View
+                                </p>
+
+                            </div>
+
+                            <div class="room-price">
+                                <strong>$499</strong>
+                                <span>/ night</span>
+                            </div>
+
+                        </div>
+
+
+                        <a href="rooms.html" class="room-link">
+                            Explore Room →
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= AMENITIES ================= -->
+
+        <section class="amenities section-padding" id="amenities">
+
+            <div class="container">
+
+                <div class="amenities-heading">
+
+                    <div class="section-label">
+
+                        <span>03</span>
+
+                        <div></div>
+
+                        <p>
+                            EVERYTHING YOU NEED
+                        </p>
+
+                    </div>
+
+                    <h2>
+                        Designed for
+                        <em>living well.</em>
+                    </h2>
+
+                </div>
+
+
+                <div class="amenities-grid">
+
+
+                    <div class="amenity-card">
+
+                        <span class="amenity-number">
+                            01
+                        </span>
+
+                        <div class="amenity-icon">
+                            ✦
+                        </div>
+
+                        <h3>
+                            Infinity Pool
+                        </h3>
+
+                        <p>
+                            Relax beside our stunning rooftop infinity pool
+                            with breathtaking views.
+                        </p>
+
+                    </div>
+
+
+                    <div class="amenity-card">
+
+                        <span class="amenity-number">
+                            02
+                        </span>
+
+                        <div class="amenity-icon">
+                            ✧
+                        </div>
+
+                        <h3>
+                            Fine Dining
+                        </h3>
+
+                        <p>
+                            Experience carefully crafted cuisine from
+                            our award-winning chefs.
+                        </p>
+
+                    </div>
+
+
+                    <div class="amenity-card">
+
+                        <span class="amenity-number">
+                            03
+                        </span>
+
+                        <div class="amenity-icon">
+                            ◇
+                        </div>
+
+                        <h3>
+                            Wellness & Spa
+                        </h3>
+
+                        <p>
+                            Restore your balance with our luxury spa
+                            and wellness treatments.
+                        </p>
+
+                    </div>
+
+
+                    <div class="amenity-card">
+
+                        <span class="amenity-number">
+                            04
+                        </span>
+
+                        <div class="amenity-icon">
+                            ○
+                        </div>
+
+                        <h3>
+                            Fitness Studio
+                        </h3>
+
+                        <p>
+                            Stay active with premium equipment and
+                            a fully equipped fitness center.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= DINING ================= -->
+
+        <section class="dining section-padding">
+
+            <div class="container dining-grid">
+
+                <div class="dining-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1400&q=85"
+                        alt="Luxury restaurant dining"
+                        loading="lazy"
+                    >
+
+                </div>
+
+
+                <div class="dining-content">
+
+                    <div class="section-label">
+
+                        <span>04</span>
+
+                        <div></div>
+
+                        <p>
+                            TASTE THE EXCEPTIONAL
+                        </p>
+
+                    </div>
+
+                    <h2>
+                        Every meal is
+                        <em>a memory.</em>
+                    </h2>
+
+                    <p>
+                        From intimate breakfasts to unforgettable
+                        evening dining, our culinary team creates
+                        experiences worth remembering.
+                    </p>
+
+                    <a href="contact.html" class="text-link">
+                        Explore Dining
+                        <span>↗</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= TESTIMONIALS ================= -->
+
+        <section class="testimonials section-padding">
+
+            <div class="container">
+
+                <div class="testimonial-heading">
+
+                    <div class="section-label">
+
+                        <span>05</span>
+
+                        <div></div>
+
+                        <p>
+                            GUEST STORIES
+                        </p>
+
+                    </div>
+
+                    <h2>
+                        Loved by guests
+                        <em>worldwide.</em>
+                    </h2>
+
+                </div>
+
+
+                <div class="testimonial-grid">
+
+
+                    <article class="testimonial-card">
+
+                        <div class="stars">
+                            ★★★★★
+                        </div>
+
+                        <p>
+                            “From the beautiful room to the exceptional
+                            service, everything was absolutely perfect.
+                            LuxeStay exceeded every expectation.”
+                        </p>
+
+                        <div class="guest">
+
+                            <div class="guest-avatar">
+                                AM
+                            </div>
+
+                            <div>
+                                <strong>
+                                    Amelia Morgan
+                                </strong>
+
+                                <span>
+                                    New York, USA
+                                </span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="testimonial-card featured">
+
+                        <div class="stars">
+                            ★★★★★
+                        </div>
+
+                        <p>
+                            “An unforgettable experience. The attention
+                            to detail, dining, and hospitality made our
+                            anniversary truly special.”
+                        </p>
+
+                        <div class="guest">
+
+                            <div class="guest-avatar">
+                                JD
+                            </div>
+
+                            <div>
+                                <strong>
+                                    James Davis
+                                </strong>
+
+                                <span>
+                                    London, UK
+                                </span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="testimonial-card">
+
+                        <div class="stars">
+                            ★★★★★
+                        </div>
+
+                        <p>
+                            “Beautiful property, incredible rooms and
+                            genuinely warm service. I would happily
+                            stay here again.”
+                        </p>
+
+                        <div class="guest">
+
+                            <div class="guest-avatar">
+                                SK
+                            </div>
+
+                            <div>
+                                <strong>
+                                    Sophia Kim
+                                </strong>
+
+                                <span>
+                                    Seoul, South Korea
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CTA ================= -->
+
+        <section class="cta">
+
+            <div class="cta-overlay"></div>
+
+            <div class="container cta-content">
+
+                <p>
+                    YOUR NEXT ESCAPE STARTS HERE
+                </p>
+
+                <h2>
+                    Make your stay
+                    <em>extraordinary.</em>
+                </h2>
+
+                <a href="#booking" class="btn btn-primary">
+                    Reserve Your Stay
+                    <span>→</span>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-main">
+
+
+                <div class="footer-brand">
+
+                    <a href="index.html" class="logo">
+                        LUXE<span>STAY</span>
+                    </a>
+
+                    <p>
+                        A refined destination where exceptional
+                        hospitality meets timeless luxury.
+                    </p>
+
+                    <div class="social-links">
+
+                        <a href="#" aria-label="Instagram">
+                            IG
+                        </a>
+
+                        <a href="#" aria-label="Facebook">
+                            FB
+                        </a>
+
+                        <a href="#" aria-label="Twitter">
+                            X
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h4>
+                        EXPLORE
+                    </h4>
+
+                    <a href="rooms.html">
+                        Rooms & Suites
+                    </a>
+
+                    <a href="about.html">
+                        About Us
+                    </a>
+
+                    <a href="#amenities">
+                        Amenities
+                    </a>
+
+                    <a href="contact.html">
+                        Contact
+                    </a>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h4>
+                        SERVICES
+                    </h4>
+
+                    <a href="#">
+                        Dining
+                    </a>
+
+                    <a href="#">
+                        Spa & Wellness
+                    </a>
+
+                    <a href="#">
+                        Events
+                    </a>
+
+                    <a href="#">
+                        Concierge
+                    </a>
+
+                </div>
+
+
+                <div class="footer-column footer-contact">
+
+                    <h4>
+                        GET IN TOUCH
+                    </h4>
+
+                    <p>
+                        128 Grand Avenue
+                        <br>
+                        New York, NY 10001
+                    </p>
+
+                    <a href="tel:+12125550189">
+                        +1 212 555 0189
+                    </a>
+
+                    <a href="mailto:hello@luxestay.com">
+                        hello@luxestay.com
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    © 2026 LuxeStay. Concept project by Apex Tech Lab.
+                </p>
+
+                <div>
+                    <a href="#">
+                        Privacy Policy
+                    </a>
+
+                    <a href="#">
+                        Terms
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
